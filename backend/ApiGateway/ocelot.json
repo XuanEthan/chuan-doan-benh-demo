@@ -1,0 +1,46 @@
+{
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/api/Diagnosis/Symptoms",
+      "UpstreamHttpMethod": [ "Get" , "Options"],
+
+      "DownstreamPathTemplate": "/diagnosis/symptoms",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 8084
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/Diagnosis/Diseases",
+      "UpstreamHttpMethod": [  "Post" , "Options" ],
+
+      "DownstreamPathTemplate": "/diagnosis/diseases",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 8084
+        }
+      ]
+    },
+    {
+      "UpstreamPathTemplate": "/api/{everything}",
+      "UpstreamHttpMethod": [ "Get", "Post", "Put", "Delete" , "Options" ],
+
+      "DownstreamPathTemplate": "/api/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5223
+        }
+      ]
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "http://localhost:5000"
+  }
+}

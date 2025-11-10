@@ -1,0 +1,2 @@
+Đọc cái này trước :
+	Vào storeservice , chọn file nào có đuôi .sln , sẽ mở dự án (Bao gồm api gate way , storeservice , còn diagnosisservice thì xem readme của folder đó) . Để chạy được cần thay đổi local url ở ở apigateway(ocelot) , frontend(http)
